@@ -1,262 +1,527 @@
 <!DOCTYPE html>
-<html lang="zh-CN">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ErikZhang · 个人主页</title>
-<meta name="description" content="ErikZhang 的个人主页：软件工程在读，关注前端与测试方向。">
-<style>
-  :root{
-    --bg:#08090d;
-    --panel:rgba(255,255,255,.045);
-    --line:rgba(255,255,255,.10);
-    --text:#e8ecf4;
-    --muted:#8f9bb3;
-    --accent:#6ea8ff;
-    --accent2:#a07bff;
-    --mono:"JetBrains Mono","SFMono-Regular",Consolas,"Liberation Mono",monospace;
-  }
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{
-    background:var(--bg);
-    color:var(--text);
-    font-family:-apple-system,"Segoe UI","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
-    -webkit-font-smoothing:antialiased;
-    line-height:1.7;
-    min-height:100vh;
-    position:relative;
-    overflow-x:hidden;
-  }
-  /* 背景：网格 + 双色光晕 */
-  .bg-grid{
-    position:fixed;inset:0;z-index:-2;pointer-events:none;
-    background-image:
-      linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),
-      linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);
-    background-size:56px 56px;
-    mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 20%,transparent 78%);
-    -webkit-mask-image:radial-gradient(ellipse 80% 60% at 50% 0%,#000 20%,transparent 78%);
-  }
-  .glow{
-    position:fixed;z-index:-1;pointer-events:none;
-    width:820px;height:820px;border-radius:50%;
-    filter:blur(110px);opacity:.5;
-  }
-  .glow-a{top:-360px;left:-220px;background:radial-gradient(circle,#2b5cff 0%,transparent 70%)}
-  .glow-b{top:-420px;right:-260px;background:radial-gradient(circle,#8b3bff 0%,transparent 70%)}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prize Machine Supplier & Manufacturer | Claw, Capsule, Clip Wholesale</title>
+  <meta name="description" content="YBH Arcade supplies wholesale prize machines — claw, capsule/gashapon, clip and skill prize machines — with OEM/ODM, venue layout planning and after-sales support. Request a quote.">
+  <meta name="robots" content="index, follow">
+  <link rel="stylesheet" href="assets/css/style.css">
 
-  .wrap{max-width:760px;margin:0 auto;padding:88px 24px 64px}
+  <!-- Organization structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "YBH Arcade",
+    "legalName": "Guangzhou Youbohui Technology Co., Ltd.",
+    "url": "{{TODO: site canonical URL}}",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "No. 11, Shixin Road, Donghuan Street, Panyu District",
+      "addressLocality": "Guangzhou",
+      "addressCountry": "CN"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "name": "Luli",
+      "telephone": "+86 152 1761 8969",
+      "email": "luli@gzybhw.cn"
+    }
+  }
+  </script>
 
-  /* ==== 头部名片 ==== */
-  .avatar{
-    width:76px;height:76px;border-radius:20px;
-    display:flex;align-items:center;justify-content:center;
-    font-family:var(--mono);font-size:26px;letter-spacing:.5px;font-weight:600;
-    color:#0a0c12;
-    background:linear-gradient(135deg,#8fc0ff,#b79bff);
-    box-shadow:0 0 0 1px rgba(255,255,255,.16),0 14px 40px -12px rgba(120,140,255,.7);
-    margin-bottom:26px;
+  <!-- WebSite structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "YBH Arcade — Prize Machines",
+    "url": "{{TODO: site canonical URL}}",
+    "publisher": { "@type": "Organization", "name": "YBH Arcade" }
   }
-  .eyebrow{
-    font-family:var(--mono);font-size:11px;letter-spacing:2.4px;
-    color:var(--accent);text-transform:uppercase;margin:0 0 12px;
-  }
-  h1{
-    font-size:clamp(32px,6vw,52px);line-height:1.15;margin:0 0 14px;
-    letter-spacing:-.02em;font-weight:700;
-    background:linear-gradient(180deg,#ffffff 20%,#9aa9c6 100%);
-    -webkit-background-clip:text;background-clip:text;color:transparent;
-  }
-  .tagline{
-    margin:0 0 20px;font-size:15px;color:#b9c4d8;
-    font-family:var(--mono);letter-spacing:.3px;
-  }
-  .intro{
-    margin:0;font-size:15.5px;color:var(--muted);max-width:56ch;
-  }
-  .intro strong{color:#dbe4f5;font-weight:600}
+  </script>
 
-  /* 技能标签 */
-  .skills{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px}
-  .chip{
-    font-family:var(--mono);font-size:12.5px;padding:5px 11px;border-radius:999px;
-    color:#c8d3e8;background:var(--panel);border:1px solid var(--line);
-    transition:border-color .2s ease,color .2s ease,background .2s ease;
+  <!-- FAQPage structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "Do you supply prize machines wholesale?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. YBH Arcade supplies claw, capsule/gashapon, clip and skill prize machines for wholesale to venue operators and distributors. Minimum order quantity: {{TODO: MOQ}}."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you customize the machines?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We provide OEM and ODM support, including artwork, cabinet, game logic and branding customization."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What venues are your prize machines suitable for?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Our machines are designed for arcades, family entertainment centers (FECs), malls, indoor playgrounds, family centers and amusement parks."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What after-sales support do you provide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "We provide remote troubleshooting, on-demand spare parts supply, installation guidance and lifetime technical guidance for global operators."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Where is your company based?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "YBH Arcade is operated by Guangzhou Youbohui Technology Co., Ltd., based in Panyu District, Guangzhou, China."
+        }
+      }
+    ]
   }
-  .chip:hover{border-color:rgba(110,168,255,.55);color:#fff;background:rgba(110,168,255,.10)}
-
-  /* ==== 联系方式 ==== */
-  .section-title{
-    display:flex;align-items:center;gap:12px;
-    margin:64px 0 18px;font-family:var(--mono);font-size:12px;
-    letter-spacing:2px;color:var(--muted);text-transform:uppercase;
-  }
-  .section-title::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent)}
-
-  .cards{display:grid;grid-template-columns:1fr;gap:12px}
-  @media(min-width:640px){.cards{grid-template-columns:1fr 1fr}}
-
-  .card{
-    display:flex;align-items:center;gap:14px;
-    padding:16px 18px;border-radius:14px;text-decoration:none;
-    background:var(--panel);border:1px solid var(--line);
-    color:inherit;position:relative;overflow:hidden;
-    transition:transform .18s ease,border-color .18s ease,background .18s ease;
-  }
-  .card::before{
-    content:"";position:absolute;inset:0;opacity:0;
-    background:linear-gradient(120deg,rgba(110,168,255,.10),rgba(160,123,255,.08));
-    transition:opacity .18s ease;
-  }
-  .card:hover{transform:translateY(-2px);border-color:rgba(110,168,255,.45)}
-  .card:hover::before{opacity:1}
-  .ic{
-    width:36px;height:36px;flex:0 0 36px;border-radius:10px;
-    display:flex;align-items:center;justify-content:center;
-    background:rgba(255,255,255,.06);border:1px solid var(--line);
-    color:var(--accent);
-  }
-  .ic svg{width:17px;height:17px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
-  .meta{min-width:0}
-  .meta .k{font-family:var(--mono);font-size:11px;letter-spacing:1.4px;color:var(--muted);text-transform:uppercase}
-  .meta .v{display:block;font-size:14.5px;color:#eef3fb;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
-
-  /* 复制按钮 */
-  .copy{
-    margin-left:auto;flex:0 0 auto;
-    font-family:var(--mono);font-size:11px;letter-spacing:.6px;
-    padding:5px 9px;border-radius:8px;cursor:pointer;
-    color:#9fb2d4;background:rgba(255,255,255,.04);
-    border:1px solid var(--line);
-    transition:color .18s ease,border-color .18s ease;
-  }
-  .copy:hover{color:#fff;border-color:rgba(110,168,255,.5)}
-
-  footer{
-    margin-top:72px;padding-top:22px;border-top:1px solid var(--line);
-    font-family:var(--mono);font-size:11.5px;letter-spacing:.6px;color:#5f6a80;
-    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
-  }
-
-  .toast{
-    position:fixed;left:50%;bottom:34px;transform:translate(-50%,16px);
-    background:rgba(18,22,32,.92);border:1px solid rgba(110,168,255,.45);
-    color:#dbe7ff;font-family:var(--mono);font-size:12.5px;
-    padding:9px 16px;border-radius:10px;opacity:0;pointer-events:none;
-    transition:opacity .22s ease,transform .22s ease;
-    backdrop-filter:blur(10px);
-  }
-  .toast.on{opacity:1;transform:translate(-50%,0)}
-
-  @media (prefers-reduced-motion:reduce){
-    *{transition:none!important}
-  }
-</style>
+  </script>
 </head>
 <body>
-<div class="bg-grid" aria-hidden="true"></div>
-<div class="glow glow-a" aria-hidden="true"></div>
-<div class="glow glow-b" aria-hidden="true"></div>
 
-<div class="wrap">
+  <!-- ===== 1. Top navigation ===== -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="brand" href="index.html" aria-label="YBH Arcade home">
+        <span class="brand-mark" aria-hidden="true">Y</span>
+        <span>YBH Arcade</span>
+      </a>
 
-  <!-- ===== 名片头部 ===== -->
-  <header>
-    <div class="avatar" aria-hidden="true">EZ</div>
-    <p class="eyebrow">Personal Card</p>
-    <h1>ErikZhang</h1>
-    <p class="tagline">软件工程在读 · 前端与测试方向</p>
-    <p class="intro">
-      主要用 <strong>Java</strong> 和 <strong>Python</strong> 写东西，也折腾一点前端和 Linux。
-      最近在做产品测试实习，习惯把问题拆开、逐条确认，而不是先猜一个答案。
-    </p>
+      <nav class="nav-menu" id="navMenu" aria-label="Primary navigation">
+        <a href="index.html" class="active">Home</a>
+        <div class="has-drop">
+          <button class="drop-toggle" aria-haspopup="true" aria-expanded="false">Categories</button>
+          <div class="drop-menu">
+            <a href="products/#claw">Claw &amp; Plush Machines</a>
+            <a href="products/#capsule">Capsule &amp; Gashapon Machines</a>
+            <a href="products/#clip">Clip Prize Machines</a>
+            <a href="products/#skill">Skill Prize Machines</a>
+            <a href="products/#shooting">Prize Shooting Machines</a>
+          </div>
+        </div>
+        <a href="solutions/">Solutions</a>
+        <a href="about/">About</a>
+        <a href="blog/">Blog</a>
+        <a href="contact/">Contact</a>
+      </nav>
 
-    <div class="skills" aria-label="技能">
-      <span class="chip">Java</span>
-      <span class="chip">Python</span>
-      <span class="chip">MySQL</span>
-      <span class="chip">Linux</span>
-      <span class="chip">HTML / CSS / JS</span>
-      <span class="chip">功能测试</span>
+      <div class="nav-cta">
+        <a class="btn btn-primary" href="contact/">Get a Quote</a>
+        <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
     </div>
   </header>
 
-  <!-- ===== 联系方式 ===== -->
-  <section>
-    <h2 class="section-title">Contact</h2>
-    <div class="cards">
+  <main>
 
-      <!-- 邮箱：把 href 和下面的文字都替换成你的真实邮箱 -->
-      <a class="card" href="mailto:your@email.com">
-        <span class="ic" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>
-        </span>
-        <span class="meta">
-          <span class="k">Email</span>
-          <span class="v">your@email.com</span>
-        </span>
-      </a>
+    <!-- ===== 2. Hero ===== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Prize Machine Manufacturer &amp; Supplier</span>
+          <h1>Wholesale Prize Machines for Arcades, FECs and Malls</h1>
+          <p class="lead">
+            Source claw, capsule/gashapon, clip and skill prize machines through one sourcing point —
+            with venue layout support, OEM/ODM customization and after-sales spare parts.
+          </p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="contact/">Get a Quote</a>
+            <a class="btn btn-outline" href="products/">Request Catalog</a>
+          </div>
+        </div>
+        <div class="hero-media" role="img" aria-label="Arcade prize machine lineup showroom visual">
+          <!-- Replace with 16:9 WebP hero image: assets/img/hero.webp, loading="lazy" -->
+          <span>Hero visual — 16:9</span>
+        </div>
+      </div>
+    </section>
 
-      <a class="card" href="https://github.com/YBHxz" target="_blank" rel="noopener">
-        <span class="ic" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2.5-6-3"/><path d="M15 21v-3.3a3 3 0 0 0-.8-2.3c2.7-.3 5.4-1.3 5.4-6a4.7 4.7 0 0 0-1.3-3.3 4.4 4.4 0 0 0-.1-3.3s-1.1-.3-3.5 1.3a12 12 0 0 0-6.3 0C6.5 1.4 5.4 1.7 5.4 1.7a4.4 4.4 0 0 0-.1 3.3A4.7 4.7 0 0 0 4 8.3c0 4.7 2.7 5.7 5.4 6a3 3 0 0 0-.8 2.3V21"/></svg>
-        </span>
-        <span class="meta">
-          <span class="k">GitHub</span>
-          <span class="v">github.com/YBHxz</span>
-        </span>
-      </a>
+    <!-- ===== 3. Category entries (5 cards) ===== -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <h2>Our Prize Machine Categories</h2>
+          <p>A focused lineup of prize-dispensing machines for commercial venues.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card" id="claw">
+            <div class="card-media" role="img" aria-label="Claw and plush prize machine">Claw machine visual</div>
+            <div class="card-body">
+              <h3>Claw &amp; Plush Machines</h3>
+              <p>Crane-style machines for plush toys, blind boxes and capsule prizes, available in single and multi-player layouts.</p>
+              <a class="card-link" href="products/#claw">View claw machines</a>
+            </div>
+          </article>
 
-      <!-- 本站：如果你的 Pages 地址变了，把这行改掉 -->
-      <a class="card" href="https://ybhxz.github.io/one/">
-        <span class="ic" aria-hidden="true">
-          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18"/></svg>
-        </span>
-        <span class="meta">
-          <span class="k">Website</span>
-          <span class="v">ybhxz.github.io/one</span>
-        </span>
-      </a>
+          <article class="card" id="capsule">
+            <div class="card-media" role="img" aria-label="Capsule and gashapon prize machine">Capsule machine visual</div>
+            <div class="card-body">
+              <h3>Capsule &amp; Gashapon Machines</h3>
+              <p>Single-, double- and triple-deck capsule and candy vending machines for malls, arcades and playgrounds.</p>
+              <a class="card-link" href="products/#capsule">View capsule machines</a>
+            </div>
+          </article>
 
+          <article class="card" id="clip">
+            <div class="card-media" role="img" aria-label="Clip prize hanging gift machine">Clip machine visual</div>
+            <div class="card-body">
+              <h3>Clip Prize Machines</h3>
+              <p>Slim hanging-gift clip machines and wheel-striker units for cards, charms and pendants at eye level.</p>
+              <a class="card-link" href="products/#clip">View clip machines</a>
+            </div>
+          </article>
+
+          <article class="card" id="skill">
+            <div class="card-media" role="img" aria-label="Cut rope and ball drop skill prize machine">Skill prize visual</div>
+            <div class="card-body">
+              <h3>Skill Prize Machines</h3>
+              <p>Cut rope, ball drop and card-prize machines that reward skill-based play for family zones and cinemas.</p>
+              <a class="card-link" href="products/#skill">View skill prizes</a>
+            </div>
+          </article>
+
+          <article class="card" id="shooting">
+            <div class="card-media" role="img" aria-label="Light gun prize shooting arcade machine">Prize shooter visual</div>
+            <div class="card-body">
+              <h3>Prize Shooting Machines</h3>
+              <p>Light-gun and target-shooting cabinets that award capsule prizes for each successful round.</p>
+              <a class="card-link" href="products/#shooting">View prize shooters</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. Featured products (4) ===== -->
+    <section class="section" id="featured">
+      <div class="container">
+        <div class="section-head">
+          <h2>Featured Prize Machines</h2>
+          <p>Representative models from the current lineup. Full specifications available on request.</p>
+        </div>
+        <div class="grid-4">
+          <article class="card">
+            <div class="card-media" role="img" aria-label="Crazy Gift two player plush and capsule claw machine">Product image</div>
+            <div class="card-body">
+              <h3>Crazy Gift — Claw Machine</h3>
+              <p>Two-player claw cabinet with rail-mounted claw and a wide front that doubles as a display case for plush and capsule prizes.</p>
+              <p><strong>Spec:</strong> 2 players.</p>
+              <p><strong>Order &amp; custom:</strong> OEM/ODM supported; MOQ {{TODO: MOQ}}.</p>
+              <a class="card-link" href="products/crazy-gift-claw-machine-with-plush-and-capsule-prizes.html">View details</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" role="img" aria-label="Futuristic Capsule triple-tier capsule prize machine">Product image</div>
+            <div class="card-body">
+              <h3>Futuristic Capsule — Triple-Tier Machine</h3>
+              <p>Space-themed triple-tier prize and capsule machine with an upper dome and lower cabinet; prizes on visible display.</p>
+              <p><strong>Spec:</strong> Triple-deck structure.</p>
+              <p><strong>Order &amp; custom:</strong> OEM/ODM supported; MOQ {{TODO: MOQ}}.</p>
+              <a class="card-link" href="products/futuristic-capsule-triple-deck-capsule-and-prize-arcade-machine.html">View details</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" role="img" aria-label="Clip Show hanging gift clip machine">Product image</div>
+            <div class="card-body">
+              <h3>Clip Show — Hanging Gift Clip Machine</h3>
+              <p>Slim cabinet with prizes at eye level; hanging stock can be re-themed from plush pendants to other hanging gifts.</p>
+              <p><strong>Spec:</strong> Hanging clip layout.</p>
+              <p><strong>Order &amp; custom:</strong> OEM/ODM supported; MOQ {{TODO: MOQ}}.</p>
+              <a class="card-link" href="products/clip-show-hanging-gift-clip-machine-wholesale.html">View details</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-media" role="img" aria-label="Pink Cut cut rope prize machine for arcade and mall">Product image</div>
+            <div class="card-body">
+              <h3>Pink Cut — Cut Rope Prize Machine</h3>
+              <p>Single-player cut-rope machine with crystal crown signage, neon oval window, interior lighting, coin acceptor and prize door.</p>
+              <p><strong>Spec:</strong> 1 player; installation guidance and spare cutters supplied.</p>
+              <p><strong>Order &amp; custom:</strong> OEM/ODM supported; MOQ {{TODO: MOQ}}.</p>
+              <a class="card-link" href="products/pink-cut-cut-rope-prize-machine-for-arcade-fec-mall.html">View details</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 5. Why choose us (4 capabilities) ===== -->
+    <section class="section" id="why-us">
+      <div class="container">
+        <div class="section-head">
+          <h2>Why Work With YBH Arcade</h2>
+          <p>Sourcing support across planning, customization, quality control and after-sales.</p>
+        </div>
+        <div class="features-grid">
+          <div class="feature">
+            <div class="icon" aria-hidden="true">▦</div>
+            <h3>Venue Layout Planning</h3>
+            <p>Custom layout planning and machine mix recommendations for your venue, based on your floor space and target players.</p>
+          </div>
+          <div class="feature">
+            <div class="icon" aria-hidden="true">✎</div>
+            <h3>OEM &amp; ODM Customization</h3>
+            <p>Customization covers artwork, cabinet, game logic and branding to match your venue identity.</p>
+          </div>
+          <div class="feature">
+            <div class="icon" aria-hidden="true">✓</div>
+            <h3>Quality Inspection &amp; Aging Test</h3>
+            <p>Supplier qualification checks and continuous aging testing to support stable machine performance. Certificates by model are available on request.</p>
+          </div>
+          <div class="feature">
+            <div class="icon" aria-hidden="true">⚙</div>
+            <h3>After-Sales &amp; Spare Parts</h3>
+            <p>Remote troubleshooting, on-demand spare parts supply, installation guidance and lifetime technical guidance for global operators.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. Service process (4 steps) ===== -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head">
+          <h2>How the Sourcing Process Works</h2>
+          <p>From your first inquiry to after-delivery support.</p>
+        </div>
+        <div class="steps">
+          <div class="step">
+            <div class="step-num">1</div>
+            <h3>Inquiry</h3>
+            <p>Share your venue type, target machines and quantity requirements.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">2</div>
+            <h3>Solution &amp; Quote</h3>
+            <p>We propose a machine mix and provide a tailored quotation based on your needs.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">3</div>
+            <h3>Production &amp; QC</h3>
+            <p>Machines are prepared through vetted partner factories, with quality inspection before dispatch.</p>
+          </div>
+          <div class="step">
+            <div class="step-num">4</div>
+            <h3>Shipping &amp; After-Sales</h3>
+            <p>Freight arrangements, installation guidance, spare parts and ongoing technical support after delivery.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 7. Customer scenarios (3 types) ===== -->
+    <section class="section" id="scenarios">
+      <div class="container">
+        <div class="section-head">
+          <h2>Solutions by Customer Type</h2>
+          <p>Common venue challenges and how our lineup and support address them.</p>
+        </div>
+        <div class="scenario-grid">
+          <article class="scenario">
+            <h3>FEC Operators</h3>
+            <p class="pain">Need a balanced machine mix that fills the floor, keeps families playing and supports repeat visits across multiple zones.</p>
+            <p class="sol"><strong>Our approach:</strong> Venue layout planning and a mixed lineup of claw, capsule, clip and skill machines suited to family entertainment centers.</p>
+          </article>
+          <article class="scenario">
+            <h3>Mall Operators</h3>
+            <p class="pain">Limited corner or aisle space, with strong focus on visual appeal, unattended operation and fast turnover in high-traffic areas.</p>
+            <p class="sol"><strong>Our approach:</strong> Compact and eye-catching prize machines for mall aisles and corners, with configurable prizes and content for each location.</p>
+          </article>
+          <article class="scenario">
+            <h3>Distributors</h3>
+            <p class="pain">Need a broad range from one sourcing point, consistent supply, consolidated orders and competitive factory-level terms.</p>
+            <p class="sol"><strong>Our approach:</strong> Consolidated sourcing across vetted partner factories, wholesale supply and OEM/ODM support for resale markets.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. Social proof: SKIPPED =====
+         No confirmed customer testimonials, trade-show appearances or certifications
+         are available for public use. This section is intentionally omitted.
+         Do not add customer names, logos, sales figures or certificate claims
+         until confirmed by the business owner. -->
+
+    <!-- ===== 9. FAQ (5 items) ===== -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <h2>Frequently Asked Questions</h2>
+        </div>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Do you supply prize machines wholesale?</span>
+              <span class="chev" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-a">
+              <p>Yes. YBH Arcade supplies claw, capsule/gashapon, clip and skill prize machines for wholesale to venue operators and distributors. Minimum order quantity: {{TODO: MOQ}}.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Can you customize the machines?</span>
+              <span class="chev" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-a">
+              <p>We provide OEM and ODM support, including artwork, cabinet, game logic and branding customization.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>What venues are your prize machines suitable for?</span>
+              <span class="chev" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-a">
+              <p>Our machines are designed for arcades, family entertainment centers (FECs), malls, indoor playgrounds, family centers and amusement parks.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>What after-sales support do you provide?</span>
+              <span class="chev" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-a">
+              <p>We provide remote troubleshooting, on-demand spare parts supply, installation guidance and lifetime technical guidance for global operators.</p>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-q" aria-expanded="false">
+              <span>Where is your company based?</span>
+              <span class="chev" aria-hidden="true">▾</span>
+            </button>
+            <div class="faq-a">
+              <p>YBH Arcade is operated by Guangzhou Youbohui Technology Co., Ltd., based in Panyu District, Guangzhou, China.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 10. Inquiry section ===== -->
+    <section class="section inquiry" id="inquiry">
+      <div class="container inquiry-grid">
+        <div class="inquiry-side">
+          <h2>Request a Quote</h2>
+          <p class="contact-line">Tell us your venue and machine needs, and our sales team will respond with a proposal.</p>
+          <p class="contact-line">Email: <a href="mailto:luli@gzybhw.cn">luli@gzybhw.cn</a></p>
+          <p class="contact-line">WhatsApp / WeChat: {{TODO: WhatsApp number / QR}}</p>
+          <p class="contact-line">Phone: <a href="tel:+8615217618969">+86 152 1761 8969</a></p>
+          <p class="contact-line">Response time: {{TODO: confirmed response-time commitment}}</p>
+        </div>
+        <form class="form-grid" action="{{TODO: form submission endpoint}}" method="post" novalidate>
+          <div class="field">
+            <label for="name">Name *</label>
+            <input id="name" name="name" type="text" required autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="company">Company</label>
+            <input id="company" name="company" type="text" autocomplete="organization">
+          </div>
+          <div class="field">
+            <label for="country">Country *</label>
+            <input id="country" name="country" type="text" required autocomplete="country-name">
+          </div>
+          <div class="field">
+            <label for="category">Product Category</label>
+            <select id="category" name="category">
+              <option value="">Select a category</option>
+              <option value="claw">Claw &amp; Plush Machines</option>
+              <option value="capsule">Capsule &amp; Gashapon Machines</option>
+              <option value="clip">Clip Prize Machines</option>
+              <option value="skill">Skill Prize Machines</option>
+              <option value="shooting">Prize Shooting Machines</option>
+              <option value="mixed">Mixed / Full Venue Mix</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="quantity">Quantity</label>
+            <input id="quantity" name="quantity" type="number" min="1" inputmode="numeric">
+          </div>
+          <div class="field">
+            <label for="whatsapp">WhatsApp *</label>
+            <input id="whatsapp" name="whatsapp" type="tel" required autocomplete="tel">
+          </div>
+          <div class="field full">
+            <label for="message">Your Requirements</label>
+            <textarea id="message" name="message" placeholder="Venue type, target models, budget or any customization needs"></textarea>
+          </div>
+          <div class="field full">
+            <button class="btn btn-primary" type="submit">Send Inquiry</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== 11. Footer ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="index.html">
+            <span class="brand-mark" aria-hidden="true">Y</span>
+            <span>YBH Arcade</span>
+          </a>
+          <p style="margin-top:12px; color:var(--text-2); font-size:var(--fs-sm);">
+            Prize machine supplier for arcades, FECs, malls, playgrounds and distributors worldwide.
+          </p>
+        </div>
+        <div>
+          <h4>Categories</h4>
+          <ul>
+            <li><a href="products/#claw">Claw &amp; Plush Machines</a></li>
+            <li><a href="products/#capsule">Capsule &amp; Gashapon</a></li>
+            <li><a href="products/#clip">Clip Prize Machines</a></li>
+            <li><a href="products/#skill">Skill Prize Machines</a></li>
+            <li><a href="products/#shooting">Prize Shooting Machines</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <ul>
+            <li><a href="about/">About Us</a></li>
+            <li><a href="solutions/">Solutions</a></li>
+            <li><a href="blog/">Blog</a></li>
+            <li><a href="contact/">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <ul>
+            <li><a href="mailto:luli@gzybhw.cn">luli@gzybhw.cn</a></li>
+            <li><a href="tel:+8615217618969">+86 152 1761 8969</a></li>
+            <li><span style="color:var(--text-2); font-size:var(--fs-sm);">Panyu District, Guangzhou, China</span></li>
+            <li><a href="{{TODO: social media links}}">Social media: {{TODO: links}}</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span id="year"></span> Guangzhou Youbohui Technology Co., Ltd. All rights reserved.</span>
+        <span><a href="sitemap.xml">Sitemap</a> · <a href="robots.txt">Robots</a></span>
+      </div>
     </div>
-  </section>
-
-  <footer>
-    <span>© 2026 ErikZhang</span>
-    <span>Hosted on GitHub Pages</span>
   </footer>
 
-</div>
-
-<div class="toast" id="toast" role="status" aria-live="polite">已复制</div>
-
-<script>
-  // 点击邮箱卡片时复制邮箱，而不是弹邮件客户端
-  (function () {
-    var toast = document.getElementById('toast');
-    var timer = null;
-
-    function showToast(msg) {
-      toast.textContent = msg;
-      toast.classList.add('on');
-      clearTimeout(timer);
-      timer = setTimeout(function () { toast.classList.remove('on'); }, 1600);
-    }
-
-    document.querySelectorAll('.card[href^="mailto:"]').forEach(function (card) {
-      card.addEventListener('click', function (e) {
-        var addr = card.getAttribute('href').replace('mailto:', '');
-        if (!navigator.clipboard) return; // 不支持则退回默认行为
-        e.preventDefault();
-        navigator.clipboard.writeText(addr).then(function () {
-          showToast('邮箱已复制：' + addr);
-        }).catch(function () {
-          window.location.href = card.getAttribute('href');
-        });
-      });
-    });
-  })();
-</script>
+  <script src="assets/js/main.js"></script>
 </body>
 </html>
