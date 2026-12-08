@@ -332,7 +332,7 @@ select:focus-visible, textarea:focus-visible {
   object-fit: contain;      /* 完整显示，不够的地方留白，不裁剪 */
   object-position: center;  /* 图片在框内居中 */
   display: block;
-  background: var(--card-2);/* 留白区域的底色 */
+  background: #fff;/* 留白区域的底色 */
 }
 
 
