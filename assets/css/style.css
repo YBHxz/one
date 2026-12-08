@@ -326,3 +326,11 @@ select:focus-visible, textarea:focus-visible {
   border: 1px solid var(--line);
   background: linear-gradient(135deg, var(--purple-deep), var(--card) 60%, #2A1633);
 }
+.card-img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  display: block;
+}
+
