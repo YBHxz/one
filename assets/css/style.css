@@ -315,3 +315,14 @@ select:focus-visible, textarea:focus-visible {
   .grid-4, .steps, .form-grid, .footer-grid { grid-template-columns: 1fr; }
   .hero-ctas .btn { width: 100%; }
 }
+.hero-img {
+  width: 100%;
+  max-width: 380px;      /* 改这个值缩小/放大：越小图越小 */
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: linear-gradient(135deg, var(--purple-deep), var(--card) 60%, #2A1633);
+}
