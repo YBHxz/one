@@ -316,8 +316,8 @@ select:focus-visible, textarea:focus-visible {
   .hero-ctas .btn { width: 100%; }
 }
 .hero-img {
-  width: 50%;
-  max-width: 100px;      /* 改这个值缩小/放大：越小图越小 */
+  width: 100%;
+  max-width: 300px;      /* 改这个值缩小/放大：越小图越小 */
   height: auto;
   aspect-ratio: auto;
   object-fit: contain;
