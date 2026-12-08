@@ -317,7 +317,7 @@ select:focus-visible, textarea:focus-visible {
 }
 .hero-img {
   width: 100%;
-  max-width: 380px;      /* 改这个值缩小/放大：越小图越小 */
+  max-width: 280px;      /* 改这个值缩小/放大：越小图越小 */
   height: auto;
   aspect-ratio: auto;
   object-fit: contain;
