@@ -328,7 +328,8 @@ select:focus-visible, textarea:focus-visible {
 }
 .card-img {
   width: 100%;
-  aspect-ratio: 4 / 3;
+  height: 100%;
+  aspect-ratio: 14 / 12;
   object-fit: cover;
   display: block;
 }
