@@ -328,11 +328,11 @@ select:focus-visible, textarea:focus-visible {
 }
 .card-img {
   width: 100%;
-  aspect-ratio: 14 / 12;   /* 统一基准框比例 */
-  object-fit: contain;      /* 完整显示，不够的地方留白，不裁剪 */
-  object-position: center;  /* 图片在框内居中 */
+  height: 280px;          /* 固定板块高度，改这里调板块高矮 */
+  object-fit: contain;    /* 图等比缩小，不裁剪、不超出 */
+  object-position: center;
   display: block;
-  background: #fff;/* 留白区域的底色 */
+  background: #fff;       /* 空缺处补白 */
 }
 
 
