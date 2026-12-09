@@ -35,6 +35,39 @@
     });
   });
 
+  // Category product filter (players / style / footprint)
+  var filterBar = document.querySelector("[data-filter-bar]");
+  if (filterBar) {
+    var cards = Array.prototype.slice.call(document.querySelectorAll("[data-product-card]"));
+    var emptyNote = document.querySelector("[data-empty-note]");
+    var state = { players: "all", style: "all", size: "all" };
+
+    function applyFilters() {
+      var visible = 0;
+      cards.forEach(function (card) {
+        var ok =
+          (state.players === "all" || card.dataset.players === state.players) &&
+          (state.style === "all" || card.dataset.style === state.style) &&
+          (state.size === "all" || card.dataset.size === state.size);
+        card.style.display = ok ? "" : "none";
+        if (ok) visible++;
+      });
+      if (emptyNote) emptyNote.classList.toggle("show", visible === 0);
+    }
+
+    filterBar.querySelectorAll(".filter-btn").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var group = btn.dataset.group;
+        var value = btn.dataset.value;
+        state[group] = value;
+        filterBar.querySelectorAll('.filter-btn[data-group="' + group + '"]').forEach(function (b) {
+          b.classList.toggle("active", b === btn);
+        });
+        applyFilters();
+      });
+    });
+  }
+
   // Footer year
   var yearEl = document.getElementById("year");
   if (yearEl) yearEl.textContent = new Date().getFullYear();

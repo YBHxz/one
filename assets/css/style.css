@@ -182,6 +182,17 @@ select:focus-visible, textarea:focus-visible {
   content: ""; position: absolute; inset: 0;
   background: radial-gradient(circle at 30% 20%, rgba(255,92,168,.25), transparent 55%);
 }
+.hero-img {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+  margin: 0 auto;
+  border-radius: var(--radius);
+  border: 1px solid var(--line);
+  background: linear-gradient(135deg, var(--purple-deep), var(--card) 60%, #2A1633);
+}
 
 /* ---------- Generic card grids ---------- */
 .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--sp-3); }
@@ -200,6 +211,14 @@ select:focus-visible, textarea:focus-visible {
   aspect-ratio: 4 / 3;
   background: linear-gradient(135deg, var(--card-2), var(--bg-soft));
   display: grid; place-items: center; color: var(--text-2); font-size: var(--fs-sm);
+}
+.card-img {
+  width: 100%;
+  aspect-ratio: 14 / 12;
+  object-fit: contain;
+  object-position: center;
+  display: block;
+  background: #fff;
 }
 .card-body { padding: var(--sp-3); display: flex; flex-direction: column; gap: 10px; flex: 1; }
 .card-body h3 { font-size: var(--fs-h3); }
@@ -315,24 +334,53 @@ select:focus-visible, textarea:focus-visible {
   .grid-4, .steps, .form-grid, .footer-grid { grid-template-columns: 1fr; }
   .hero-ctas .btn { width: 100%; }
 }
-.hero-img {
-  width: 100%;
-  max-width: 300px;      /* 改这个值缩小/放大：越小图越小 */
-  height: auto;
-  aspect-ratio: auto;
-  object-fit: contain;
-  margin: 0 auto;
-  border-radius: var(--radius);
-  border: 1px solid var(--line);
-  background: linear-gradient(135deg, var(--purple-deep), var(--card) 60%, #2A1633);
+
+/* ---------- Category page: breadcrumb ---------- */
+.breadcrumb { padding: var(--sp-3) 0 0; font-size: var(--fs-sm); color: var(--text-2); }
+.breadcrumb a { color: var(--text-2); }
+.breadcrumb a:hover { color: var(--pink-soft); }
+.breadcrumb span.sep { margin: 0 8px; }
+
+/* ---------- Category page: filter bar ---------- */
+.filter-bar {
+  background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: var(--sp-3); margin-bottom: var(--sp-5);
+  display: flex; flex-wrap: wrap; gap: var(--sp-3) var(--sp-4);
 }
-.card-img {
-  width: 100%;
-  height: 280px;          /* 固定板块高度，改这里调板块高矮 */
-  object-fit: contain;    /* 图等比缩小，不裁剪、不超出 */
-  object-position: center;
-  display: block;
-  background: #fff;       /* 空缺处补白 */
+.filter-group { display: flex; flex-direction: column; gap: 8px; }
+.filter-label { font-size: var(--fs-caption); color: var(--text-2); text-transform: uppercase; letter-spacing: .06em; }
+.filter-buttons { display: flex; flex-wrap: wrap; gap: 8px; }
+.filter-btn {
+  min-height: var(--tap); padding: 8px 14px; border-radius: var(--radius-sm);
+  border: 1px solid var(--line); background: var(--card-2); color: var(--text-2);
+  font-size: var(--fs-sm); cursor: pointer; transition: border-color .15s ease, color .15s ease, background .15s ease;
+}
+.filter-btn:hover { color: var(--white); border-color: var(--purple); }
+.filter-btn.active { background: linear-gradient(135deg, var(--purple), var(--purple-2)); color: var(--white); border-color: transparent; }
+
+/* ---------- Product spec tags ---------- */
+.tag-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.tag {
+  display: inline-flex; align-items: center; min-height: 28px; padding: 4px 10px;
+  border-radius: 999px; background: rgba(139, 92, 246, .14); color: var(--pink-soft);
+  font-size: var(--fs-caption); border: 1px solid var(--line);
 }
 
+/* ---------- Buying guide block ---------- */
+.guide {
+  background: var(--bg-soft); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: var(--sp-5); margin: var(--sp-8) 0;
+}
+.guide h2 { font-size: var(--fs-h2); }
+.guide p { color: var(--text-2); font-size: var(--fs-body); max-width: 78ch; }
+.guide ul { margin: var(--sp-2) 0 0; padding-left: 20px; }
+.guide li { color: var(--text-2); font-size: var(--fs-sm); margin-bottom: 8px; list-style: disc; }
 
+/* ---------- Empty filter note ---------- */
+.empty-note { display: none; text-align: center; color: var(--text-2); padding: var(--sp-5) 0; }
+.empty-note.show { display: block; }
+
+@media (max-width: 768px) {
+  .filter-bar { flex-direction: column; gap: var(--sp-2); }
+  .guide { padding: var(--sp-3); }
+}
