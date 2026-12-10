@@ -2,15 +2,21 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TL7GXPXV"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+  </script>
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>YBH Arcade</title>
-  <!-- 入口跳转页：不参与 SEO 索引；正文页面在 en/ 与 es/ 目录 -->
+  <!-- 入口跳转页：不参与 SEO 索引；正文页面在 en/、es/ 与 fr/ 目录 -->
   <meta name="robots" content="noindex, follow">
   <!-- 无 JS / JS 被拦截时的兜底：给 JS 留出判断时间，5 秒后默认进入英文首页 -->
   <meta http-equiv="refresh" content="5; url=en/index.html">
   <script>
     (function () {
-      // 1) 显式参数优先：?lang=es / ?lang=en，便于测试与落地页链接
+      // 1) 显式参数优先：?lang=es / ?lang=fr / ?lang=en，便于测试与落地页链接
       var params = new URLSearchParams(location.search);
       var forced = (params.get('lang') || '').toLowerCase();
       // 2) 读取浏览器首选语言（languages 数组，兜底 language 字段）
@@ -18,23 +24,21 @@
         ? navigator.languages[0]
         : (navigator.language || 'en');
       var lang = forced || String(preferred).toLowerCase();
-      // 西语系（es、es-ES、es-MX…）进入西语首页；其余一律进入英文首页
-      var target = lang.indexOf('es') === 0 ? 'es/index.html' : 'en/index.html';
+      // 西语系（es、es-ES、es-MX…）进入西语首页；法语系（fr、fr-FR、fr-CA…）进入法语首页；其余进入英文首页
+      var target;
+      if (lang.indexOf('es') === 0) { target = 'es/index.html'; }
+      else if (lang.indexOf('fr') === 0) { target = 'fr/index.html'; }
+      else { target = 'en/index.html'; }
       window.location.replace(target);
     })();
   </script>
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-TL7GXPXV"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-  <meta name="google-site-verification" content="myeGfolV3x5i4nZcsg5XR0-GHBU-TZaRW1-dcQyW6o8" />
+<meta name="google-site-verification" content="myeGfolV3x5i4nZcsg5XR0-GHBU-TZaRW1-dcQyW6o8" />
 </head>
 <body>
   <p>
     <a href="en/index.html">English</a> ·
-    <a href="es/index.html">Español</a>
+    <a href="es/index.html">Español</a> ·
+    <a href="fr/index.html">Français</a>
   </p>
 </body>
 </html>
