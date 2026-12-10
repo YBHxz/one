@@ -12,18 +12,21 @@
     });
   }
 
-  // Category dropdown (desktop + mobile)
-  var drop = document.querySelector(".has-drop");
-  var dropToggle = document.querySelector(".drop-toggle");
-  if (drop && dropToggle) {
-    dropToggle.addEventListener("click", function (e) {
-      e.stopPropagation();
-      drop.classList.toggle("open");
+  // Dropdowns (category + language), desktop + mobile
+  document.querySelectorAll(".has-drop").forEach(function (drop) {
+    var toggle = drop.querySelector(".drop-toggle");
+    if (toggle) {
+      toggle.addEventListener("click", function (e) {
+        e.stopPropagation();
+        drop.classList.toggle("open");
+      });
+    }
+  });
+  document.addEventListener("click", function (e) {
+    document.querySelectorAll(".has-drop.open").forEach(function (openDrop) {
+      if (!openDrop.contains(e.target)) openDrop.classList.remove("open");
     });
-    document.addEventListener("click", function (e) {
-      if (!drop.contains(e.target)) drop.classList.remove("open");
-    });
-  }
+  });
 
   // FAQ accordion
   var faqButtons = document.querySelectorAll(".faq-q");

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: {{TODO: site canonical URL}}/sitemap.xml
+Sitemap: https://ybharcade.com/sitemap.xml
