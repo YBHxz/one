@@ -66,6 +66,38 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://ybharcade.com/about/"/>
   </url>
 
+  <!-- ===== Cases ===== -->
+  <url>
+    <loc>https://ybharcade.com/cases/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ybharcade.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ybharcade.com/es/cases/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ybharcade.com/fr/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ybharcade.com/cases/"/>
+  </url>
+  <url>
+    <loc>https://ybharcade.com/es/cases/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ybharcade.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ybharcade.com/es/cases/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ybharcade.com/fr/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ybharcade.com/cases/"/>
+  </url>
+  <url>
+    <loc>https://ybharcade.com/fr/cases/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ybharcade.com/cases/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://ybharcade.com/es/cases/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://ybharcade.com/fr/cases/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://ybharcade.com/cases/"/>
+  </url>
+
   <!-- ===== Category: claw-plush ===== -->
   <url>
     <loc>https://ybharcade.com/products/claw-plush/claw-plush.html</loc>
